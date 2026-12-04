@@ -52,7 +52,7 @@ cloud_run_cmd_common="gcloud run jobs ${command} ${instance} \
     --max-retries=0 \
     --region=${region} \
     --service-account=${deployment_service_account} \
-    --set-secrets=DX_JAAS_CONFIG=dx-prod-jaas:latest \
+    --set-secrets=DX_JAAS_CONFIG=clinvar-ftp-watcher-kafka-jaas:latest \
     --set-secrets=CLINVAR_FTP_WATCHER_SLACK_BOT_TOKEN=clinvar-ingest-slack-token:latest \
     --set-env-vars=CLINVAR_FTP_WATCHER_SLACK_CHANNEL=C06QFR0278D"
 
